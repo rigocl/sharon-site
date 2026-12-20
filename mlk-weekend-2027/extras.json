@@ -1,0 +1,62 @@
+{
+ "campconway": {"links": [
+   {"site": "Expedia", "url": "https://www.expedia.com/North-Conway-Hotels-Camp-Conway-9-Br-Indoor-Pool-Sauna-Game-Room-3-Bath.h83622402.Hotel-Information"},
+   {"site": "Travelocity", "url": "https://www.travelocity.com/North-Conway-Hotels-Camp-Conway-9-Br-Indoor-Pool-Sauna-Game-Room-3-Bath.h83622402.Hotel-Information"},
+   {"site": "Trip.com", "url": "https://ph.trip.com/hotels/conway-2-hotel-detail-126810776/expansive-lodge-9-br-indoor-pool-sauna-game-room-3-bath"}]},
+ "seavey": {"links": [{"site": "Wander", "url": "https://www.wander.com/property/best-location-walk-to-town-game-rm-yard-dogs-682322670259274429"}],
+   "avail": "airbnb"},
+ "village20": {"links": [{"site": "Wotif", "url": "https://www.wotif.com/North-Conway-Hotels-Family-Friendly-White-Mountain-Escape-Hot-Tub-9bed-10bath.h119993845.Hotel-Information"}]},
+ "klodge": {"links": [{"site": "Bookabach (VRBO)", "url": "https://www.bookabach.co.nz/holiday-accommodation/p126107"}],
+   "rating": "9.8/10 (117)"},
+ "locust": {"links": [
+   {"site": "VRBO #2", "url": "https://www.vrbo.com/4766176"},
+   {"site": "Marriott #2", "url": "https://homes-and-villas.marriott.com/en/properties/40573453-north-conway-locust-lodge-2-18-beds-sleeps-28-hottub-pool"},
+   {"site": "Marriott #3", "url": "https://homes-and-villas.marriott.com/en/properties/40573455-north-conway-locust-lodge-3-18-beds-sleeps-28-hottub-pool"},
+   {"site": "Savvy", "url": "https://www.savvy.com/api/listings/locust-lodge-2-or-18-beds-sleeps-28-hottub-pool-north-conway-nh-IiuH/md"},
+   {"site": "Lake.com", "url": "https://www.lake.com/properties/locust-lodge-2-18-beds-sleeps-28-hottub-pool"}]},
+ "pinebrook": {"links": [
+   {"site": "Houfy", "url": "https://www.houfy.com/lodging/pine-brook-lodge-9-br-5-ba-game-room-fireplace/64508"},
+   {"site": "Expedia", "url": "https://www.expedia.com/North-Conway-Hotels-Pine-Brook-Lodge-Pool-Table.h32475234.Hotel-Information"},
+   {"site": "VRBO", "url": "https://www.vrbo.com/113006ha"}],
+   "a": {"Sauna": true, "Game room": "Pool table, air hockey, foosball, darts", "Fireplace": "Two"},
+   "avail": "airbnb"},
+ "wmescape": {"links": [{"site": "Alma Villas", "url": "https://almavillas.com/property/adjacent-abode-near-the-white-mountains-perfect-for-large-groups/HA-3214322285"}]},
+ "skier": {"links": [
+   {"site": "Airbnb", "url": "https://www.airbnb.com/rooms/24656912"},
+   {"site": "Expedia", "url": "https://www.expedia.com/es/Bartlett-Hoteles-NH-Skiers-Paradise.h25168249.Informacion-Hotel"}],
+   "avail": "airbnb"},
+ "wolfville": {"links": [
+   {"site": "Savvy", "url": "https://www.savvy.com/api/listings/the-historic-wolfville-mountain-home-or-sleeps-2-bartlett-nh-VwK1/md"},
+   {"site": "Marriott", "url": "https://homes-and-villas.marriott.com/en/properties/40336629-bartlett-the-historic-wolfville-mountain-home-sleeps-25"},
+   {"site": "Lake.com", "url": "https://www.lake.com/properties/the-historic-wolfville-mountain-home-sleeps-25"}],
+   "baths": 8, "price": "$6,325 for 5 nights, Jan 25-30 2027, before taxes (about $1,265/night, Savvy)"},
+ "saco": {"links": [{"site": "Lake.com", "url": "https://www.lake.com/properties/saco-river-house-10-private-acres-on-the-river-1"}],
+   "price": "Not published; contact Mount Washington Valley Vacation Rentals"},
+ "norwich": {"links": [{"site": "Travelocity", "url": "https://www.travelocity.com/Norwich-Hotels-Mansion-Near-Casinos-9BR.h22720183.Hotel-Information"}]},
+ "stonington": {"links": [
+   {"site": "Expedia", "url": "https://www.expedia.com/Stonington-Hotels-Amazing-10-Bedroom-Compound-On-The-Water-With-6-Bedroom-Home-4-Studio-Cottages.h82800406.Hotel-Information"},
+   {"site": "Trip.com", "url": "https://ph.trip.com/hotels/stonington-hotel-detail-132323571/amazing-10-bedroom-compound-on-the-water-with-6-bedroom-home-4-studio-cottages"}]},
+ "bursley": {"links": [
+   {"site": "Booking.com", "url": "https://www.booking.com/hotel/us/1670-farmhouse-is-large-and-luxurious-family-hub.html"},
+   {"site": "Hichee", "url": "https://hichee.com/listings/24669936"}],
+   "avail": "airbnb"},
+ "sandwich": {"links": [
+   {"site": "Airbnb", "url": "https://www.airbnb.com/rooms/1116225452016273904"},
+   {"site": "WeNeedaVacation", "url": "https://www.weneedavacation.com/Cape-Cod/Sandwich-Vacation-Rental-39519"},
+   {"site": "Booking.com", "url": "https://www.booking.com/hotel/us/cape-cod-estate-pool-tennis-game-barn-sleeps-20-sandwich.html"},
+   {"site": "Expedia", "url": "https://www.expedia.com/Sandwich-Hotels-Cape-Cod-Estate-Pool.h105954974.Hotel-Information"}],
+   "price": "From $920/night (Booking.com search listing)"},
+ "yarmouth": {"links": [{"site": "Travelocity", "url": "https://www.travelocity.com/West-Yarmouth-Hotels-Waterfront-Cape-Cod-Escape.h112603019.Hotel-Information"}]},
+ "seacaptain": {"links": [
+   {"site": "Marriott", "url": "https://homes-and-villas.marriott.com/en/properties/40720196-centerville-center-of-it-all-454-cv-sea-captains-estate-with-heated-pool-and-pickle-ball-court"},
+   {"site": "Expedia", "url": "https://www.expedia.com/Centerville-Hotels-Center-Of-It-All-454-Cv-Sea-Captains-Estate-With-Heated-Pool-And-Pickle-Ball-Court.h74514385.Hotel-Information"}],
+   "price": "About $1,776-$1,785/night (Marriott search listing)"},
+ "pearl": {"links": [
+   {"site": "Direct (OwnerRez)", "url": "https://property-cape-cod-rentals.hosted.ownerrez.com/the-pearl-at-sesuit-neck--east-dennis-orp5b53b15x"},
+   {"site": "WeNeedaVacation", "url": "https://www.weneedavacation.com/Cape-Cod/Dennis-Vacation-Rental-35143"},
+   {"site": "Expedia", "url": "https://www.expedia.com/Dennis-Hotels-Huge-Family-Friendly-EstatePool.h70853210.Hotel-Information"}],
+   "baths": 6, "sleeps": 17, "price": "$1,768-$2,288/night (direct booking site)"},
+ "hyannis9": {"links": [{"site": "Expedia", "url": "https://www.expedia.com/Hyannis-Hotels-Walk-To-Beaches-Ferries-9bd4baths-Sleep-20ppl.h104443349.Hotel-Information"}],
+   "rating": "9.8/10 (Expedia)"},
+ "applebrook": {"avail": "airbnb"}
+}
