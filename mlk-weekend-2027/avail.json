@@ -1,0 +1,353 @@
+[
+ {
+  "key": "norwich_green",
+  "photos": "vr2254835",
+  "park": "gw-ct",
+  "name": "Charming Estate on Norwich Green (Washington Manor)",
+  "town": "Norwich, CT",
+  "drive": 15,
+  "br": 9,
+  "baths": 4,
+  "sleeps": 16,
+  "rating": "8.8/10",
+  "a": {},
+  "offers": [
+   {
+    "site": "VRBO",
+    "url": "https://www.vrbo.com/2254835?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": "$2,580",
+    "p3": "$3,332"
+   }
+  ],
+  "notes": "1790 captain's house, 4,000 sq ft. Formal 10-seat dining room, eat-in kitchen, study. $50/night per guest over 12. Pets $200."
+ },
+ {
+  "existing": "stonington",
+  "park": "gw-ct",
+  "offers": [
+   {
+    "site": "VRBO",
+    "url": "https://www.vrbo.com/4737918?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": "$2,840",
+    "p3": "$3,898"
+   }
+  ]
+ },
+ {
+  "key": "ab18222435",
+  "park": "gw-ct",
+  "name": "Grand 9 BR Near Casinos",
+  "town": "Norwich, Connecticut",
+  "drive": 17,
+  "br": "9",
+  "baths": "4.5",
+  "sleeps": "16+",
+  "rating": "4.81 (244)",
+  "a": {
+   "Hot tub": true,
+   "Game room": true
+  },
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/18222435?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$1,751 for 2 nights",
+    "p3": "$2,526 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb 'Grand 9 BR Near Casinos'. Same town and size as the VRBO Mansion Near Casinos below; possibly the same house."
+ },
+ {
+  "key": "ab864499748390998339",
+  "park": "gw-ct",
+  "name": "The Northern Estate Oasis",
+  "town": "Groton, Connecticut",
+  "drive": 30,
+  "br": "10",
+  "baths": "4.5",
+  "sleeps": "16+",
+  "rating": "5.0 (25)",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/864499748390998339?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$5,425 for 2 nights",
+    "p3": "$7,750 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb 'The Northern Estate Oasis'."
+ },
+ {
+  "key": "ab1145199407533548279",
+  "park": "finsup",
+  "name": "Hyannis Beach House for 20 [9bd] Walk to Beaches",
+  "town": "Barnstable, Massachusetts",
+  "drive": 8,
+  "br": "9",
+  "baths": "4.5",
+  "sleeps": "16+",
+  "rating": "4.88 (25)",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1145199407533548279?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$1,803 for 2 nights",
+    "p3": null
+   }
+  ],
+  "notes": "Airbnb 'Hyannis Beach House for 20 [9bd]', walk to beaches."
+ },
+ {
+  "key": "ab1180522293804520824",
+  "park": "finsup",
+  "name": "Luxury Beach Living - Steps to the Shore!",
+  "town": "South Yarmouth, Massachusetts",
+  "drive": 14,
+  "br": "8",
+  "baths": "4",
+  "sleeps": "15",
+  "rating": "5.0 (45)",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1180522293804520824?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$1,778 for 2 nights",
+    "p3": null
+   }
+  ],
+  "notes": "Airbnb 'Luxury Beach Living - Steps to the Shore'."
+ },
+ {
+  "key": "ab1031107255893658767",
+  "park": "finsup",
+  "name": "Spacious Lakefront Estate with Pool & Views",
+  "town": "Barnstable, Massachusetts",
+  "drive": 8,
+  "br": "9",
+  "baths": "6.5",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1031107255893658767?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$4,996 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb 'Spacious Lakefront Estate with Pool & Views'. 3-night stay only."
+ },
+ {
+  "key": "ab1124678222265756701",
+  "park": "finsup",
+  "name": "Entire Community!LUX house+4 TinyHomes! 1 nt min",
+  "town": "Brewster, Massachusetts",
+  "drive": 26,
+  "br": "8",
+  "baths": "7",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1124678222265756701?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$7,404 for 2 nights",
+    "p3": "$9,770 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb: main house plus 4 tiny homes. 1-night minimum."
+ },
+ {
+  "key": "ab51581855",
+  "park": "finsup",
+  "name": "$9m waterfront resort home w/ pool, dock & 15 beds",
+  "town": "Mashpee, Massachusetts",
+  "drive": 29,
+  "br": "8",
+  "baths": "7.5",
+  "sleeps": "15",
+  "rating": "\u2014",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/51581855?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$6,089 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb '$9m waterfront resort home w/ pool, dock & 15 beds'. 3-night stay only."
+ },
+ {
+  "key": "ab1061138246807803327",
+  "park": "finsup",
+  "name": "3 Houses, 8 bedrooms / 4 bathrooms. Beds sleep 16.",
+  "town": "Falmouth, Massachusetts",
+  "drive": 29,
+  "br": "8",
+  "baths": "4",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1061138246807803327?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$4,100 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb: 3 houses, 8 bedrooms, beds sleep 16. 3-night stay only."
+ },
+ {
+  "existing": "saco",
+  "park": "kahuna",
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/19428317?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$4,011",
+    "p3": "$4,823"
+   },
+   {
+    "site": "VRBO",
+    "url": "https://www.vrbo.com/4998717?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": "$4,313",
+    "p3": "$5,438"
+   }
+  ]
+ },
+ {
+  "key": "ab1592835231419889550",
+  "park": "kahuna",
+  "name": "Rustic Mountain Side Inn Near North Conway",
+  "town": "Bartlett, New Hampshire",
+  "drive": 9,
+  "br": "10",
+  "baths": "10",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {
+   "Indoor pool": "Heated",
+   "Fireplace": true
+  },
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1592835231419889550?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$3,290 for 2 nights",
+    "p3": "$4,780 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb '200-year-old farmhouse with a heated pool' (Rustic Mountain Side Inn). 10 baths."
+ },
+ {
+  "existing": "locust",
+  "park": "kahuna",
+  "offers": [
+   {
+    "site": "Airbnb #2",
+    "url": "https://www.airbnb.com/rooms/1486134826238159825?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$10,803"
+   },
+   {
+    "site": "Airbnb #3",
+    "url": "https://www.airbnb.com/rooms/1490210845158770544?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$10,843"
+   },
+   {
+    "site": "VRBO #2",
+    "url": "https://www.vrbo.com/4766176?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": null,
+    "p3": "$12,241"
+   },
+   {
+    "site": "VRBO #3",
+    "url": "https://www.vrbo.com/4766177?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": null,
+    "p3": "$12,287"
+   }
+  ],
+  "note": "Priced per lodge. 3-night stay only."
+ },
+ {
+  "key": "ab1478547291994459085",
+  "park": "kahuna",
+  "name": "42-1 Locust Lane | Sleeps 21, Pool, Hot Tub, Views",
+  "town": "North Conway, New Hampshire",
+  "drive": 1,
+  "br": "10",
+  "baths": "5",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {
+   "Hot tub": true
+  },
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1478547291994459085?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$8,229"
+   },
+   {
+    "site": "VRBO",
+    "url": "https://www.vrbo.com/4766169?startDate=2027-01-16&endDate=2027-01-18&adults=16",
+    "p2": null,
+    "p3": "$9,363"
+   }
+  ],
+  "notes": "Airbnb '42-1 Locust Lane', sleeps 21, pool, hot tub, views. 3-night stay only. Same block as Locust Lodge."
+ },
+ {
+  "key": "ab882003832596565558",
+  "park": "danvers",
+  "name": "Entire Mansion Dream House",
+  "town": "Newburyport, Massachusetts",
+  "drive": 29,
+  "br": "8",
+  "baths": "4",
+  "sleeps": "13",
+  "rating": "\u2014",
+  "a": {
+   "Game room": true
+  },
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/882003832596565558?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": "$3,100 for 2 nights",
+    "p3": "$4,248 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb 'Entire Mansion Dream House'."
+ },
+ {
+  "key": "ab1166141569242122038",
+  "park": "danvers",
+  "name": "Luxurious 8 Bedrooms Two Suite Apartment Malden MA",
+  "town": "Malden, Massachusetts",
+  "drive": 29,
+  "br": "8",
+  "baths": "3",
+  "sleeps": "16+",
+  "rating": "\u2014",
+  "a": {},
+  "offers": [
+   {
+    "site": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1166141569242122038?check_in=2027-01-16&check_out=2027-01-18",
+    "p2": null,
+    "p3": "$2,850 for 3 nights"
+   }
+  ],
+  "notes": "Airbnb 'Luxurious 8 Bedrooms Two Suite Apartment'. 3-night stay only."
+ }
+]

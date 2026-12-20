@@ -14,6 +14,8 @@ HERE = pathlib.Path(__file__).parent
 # Published at /mlk-weekend-2027.html (the URL that was shared), beside this folder.
 OUT = HERE.parent / "mlk-weekend-2027.html"
 IMG = HERE.name + "/img"
+AVAIL = json.loads((HERE / "avail.json").read_text())
+OPEN = {a["existing"]: a for a in AVAIL if a.get("existing")}
 EXTRAS = json.loads((HERE / "extras.json").read_text()) if (HERE / "extras.json").exists() else {}
 
 AMEN = ["Hot tub", "Sauna", "Indoor pool", "Game room", "Fireplace", "Theater", "Gym", "EV charger", "Kid gear"]
@@ -195,6 +197,32 @@ def chip(label, val):
 AIRBNB_NOTE = ("Airbnb, checked 2026-12-20: “Those dates are not available” for Jan 16-18 and Jan 16-19, "
                "although the calendar does not block those days. Likely a check-in day or minimum-stay rule; ask the host.")
 
+def offers_html(offers):
+    short = lambda v: v.split(" for ")[0] if v else v
+    offers = [{**o, "p2": short(o.get("p2")), "p3": short(o.get("p3"))} for o in offers]
+    rows = "".join(f'<tr><td><a href="{e(o["url"])}" target="_blank">{e(o["site"])}</a></td><td>{e(o.get("p2") or "not offered")}</td><td>{e(o.get("p3") or "not offered")}</td></tr>' for o in offers)
+    return f'<table class="offers"><tr><th></th><th>2 nights (16-18)</th><th>3 nights (16-19)</th></tr>{rows}</table>'
+
+def avail_card(a):
+    if a.get("existing"):
+        h = next(x for p in PARKS for x in p["houses"] + p["near"] if x["key"] == a["existing"])
+        a = {**h, **a, "key": h["key"], "photos": h["key"], "notes": (a.get("note", "") + " " + h["notes"]).strip()}
+    drive = f'{a["drive"]} min' if not str(a["drive"]).endswith("walk") else "walking distance"
+    chips = "".join(chip(k, a["a"][k]) for k in AMEN if k in a["a"])
+    return f'''<article class="card open">{img(a.get("photos") or a["key"])}
+<div class="body"><h4>{e(a["name"])}</h4><div class="sub">{e(str(a["town"]))} · 🚗 {e(drive)} to park</div>
+<div class="stats"><b>{e(str(a["br"]))}</b> bedrooms · <b>{e(str(a["baths"]))}</b> baths · sleeps <b>{e(str(a["sleeps"]))}</b> · ★ {e(str(a["rating"]))}</div>
+{offers_html(a["offers"])}<div class="chips">{chips}</div><p>{e(a["notes"])}</p></div></article>'''
+
+def open_section():
+    out = ""
+    for p in PARKS:
+        cards = [a for a in AVAIL if a["park"] == p["key"]]
+        if not cards: continue
+        out += f'<h3>{e(p["name"])} <span class="sub">({len(cards)})</span></h3><div class="grid">{"".join(avail_card(a) for a in cards)}</div>'
+    return f'''<section id="open"><div class="openhead"><h2>✅ Open on your dates</h2>
+<p>Houses with 8+ bedrooms within 30 minutes of a park that Airbnb or VRBO offered for Sat Jan 16 - Mon Jan 18, 2027 (or Jan 16-19) in a dated search on 2026-12-20. Totals include the fees the site showed, before taxes. Prices and availability change; check before booking.</p></div>{out}</section>'''
+
 def house(h):
     x = EXTRAS.get(h["key"], {})
     h = {**h, **{k: v for k, v in x.items() if k in ("rating", "baths", "sleeps", "price")}}
@@ -210,6 +238,9 @@ def house(h):
     badge = f'<span class="badge">Missed cutoff: {e(h["miss"])}</span>' if h.get("miss") else ""
     price = f'<div class="price">💲 {e(h["price"])}</div>' if h.get("price") else '<div class="price none">💲 No price published without dates</div>'
     avail = f'<div class="avail">⚠ {e(AIRBNB_NOTE)}</div>' if x.get("avail") == "airbnb" else ""
+    if h["key"] in OPEN:
+        o = OPEN[h["key"]]["offers"]
+        avail = '<div class="isopen">✅ Open Jan 16-18: ' + " · ".join(f'{e(x["site"])} {e(x.get("p2") or (x.get("p3") or "") + " (3 nights)")}' for x in o) + "</div>"
     return f'''<article class="card{' miss' if badge else ''}">{badge}{img(h["key"])}
 <div class="body"><h4>{e(h["name"])}</h4><div class="sub">{e(h["town"])} · 🚗 {e(drive)} to park</div>
 <div class="stats"><b>{e(str(h["br"]))}</b> bedrooms · <b>{e(str(h["baths"]))}</b> baths · sleeps <b>{e(str(h["sleeps"]))}</b> · ★ {e(str(h["rating"]))}</div>
@@ -231,7 +262,7 @@ def park(p):
 <div class="grid">{hs}</div>
 {f'<h3 class="mh">Just missed the cutoff ({len(p["near"])})</h3><div class="grid">{near}</div>' if near else ""}</section>'''
 
-nav = "".join(f'<a href="#{p["key"]}">{e(p["name"])} <span>{len(p["houses"])}+{len(p["near"])}</span></a>' for p in PARKS)
+nav = f'<a class="navopen" href="#open">✅ Open on your dates <span>{len(AVAIL)}</span></a>' + "".join(f'<a href="#{p["key"]}">{e(p["name"])} <span>{len(p["houses"])}+{len(p["near"])}</span></a>' for p in PARKS)
 CSS = """
 *{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#f4f7fb;color:#1c2733}
 header{background:linear-gradient(135deg,#0a6ebd,#17b3c7);color:#fff;padding:40px 24px}
@@ -254,6 +285,7 @@ h3{margin:28px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,
 .btn{display:inline-block;padding:5px 12px;border-radius:8px;background:#0a6ebd;color:#fff;text-decoration:none;font-size:13px;font-weight:600}
 details{margin-top:14px;background:#fff;border-radius:10px;padding:10px 16px}.why{color:#8693a0}.empty{color:#667}
 .badge{position:absolute;top:10px;left:10px;background:#e0a800;color:#222;font-weight:700;font-size:12.5px;padding:3px 10px;border-radius:999px;z-index:2}.card{position:relative}.miss{opacity:.93}.mh{color:#8a6d00}.price{font-weight:600;color:#14612d}.price.none{color:#8693a0;font-weight:400}.avail{font-size:12.5px;background:#fff3f3;color:#8a1f1f;padding:6px 9px;border-radius:6px}.pimgs .thumbs img{height:80px}.pimgs{display:flex;flex-direction:column}.parkimg{min-height:220px;max-height:300px}
+.offers{width:100%;border-collapse:collapse;font-size:13.5px}.offers th{font-weight:600;color:#5b6b7b;text-align:left;font-size:12px}.offers td,.offers th{padding:3px 6px;border-bottom:1px solid #eef2f6}.offers td:not(:first-child){font-weight:700;color:#14612d}.open{border:2px solid #2fa35a}.openhead{background:#e7f7ec;border-radius:14px;padding:14px 20px;margin-bottom:6px}.openhead h2{margin:0}.isopen{font-size:13px;background:#e7f7ec;color:#14612d;padding:6px 9px;border-radius:6px;font-weight:600}.allh{margin-top:48px}.navopen{background:#e7f7ec!important;color:#14612d!important}
 .todo{background:#fff;border-left:4px solid #e0a800;padding:12px 18px;border-radius:8px}
 @media(max-width:800px){.park{grid-template-columns:1fr}}
 @media print{nav{display:none}.card,.park{break-inside:avoid}}
@@ -265,7 +297,9 @@ page = (f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="vie
 <p>Saturday 2027-01-16 to Monday 2027-01-18 · from Sharon, MA · parks within about 3 hours · houses with 8+ bedrooms within 30 minutes of the park.</p>
 <p>Facts were read on each linked page. Drive times are measured by road without traffic. ✓ = listed on the page · ? = not confirmed · amenities under "Not listed" may still exist.</p></header>
 <nav>{nav}</nav><main>
-<p class="todo"><b>Still to check on each listing:</b> availability and total price for Jan 16-18 (enter the dates), and the MLK-weekend minimum stay. Airbnb and VRBO blocked automated searches, so more houses may exist.</p>
+<p class="todo"><b>How to read this:</b> the first section lists houses that were bookable for your dates on 2026-12-20, with prices. The sections after it cover every park and every house found, booked or not.</p>
+{open_section()}
+<h2 class="allh">All parks and houses</h2>
 {"".join(park(p) for p in PARKS)}
 <p class="sub">Out of range (about 4 hours): Jay Peak Pump House, VT (FlowRider, 65-ft drop slide) and Kartrite, NY.</p>
 </main><script>function swap(t){{const c=t.closest(".card,.pimgs");const m=c.querySelector("img.main");const a=m.src;m.src=t.src;t.src=a;}}</script></html>""")
