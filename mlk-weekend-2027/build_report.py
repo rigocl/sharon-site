@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build index.html: MLK weekend 2027 indoor water parks and 8+ bedroom rentals.
+"""Build ../mlk-weekend-2027.html: MLK weekend 2027 indoor water parks and 8+ bedroom rentals.
 
 Park and house data live in this file. extras.json adds per-house cross-site
 links, prices, availability notes and amenity corrections. Photos are in img/
@@ -11,7 +11,9 @@ import html, json, pathlib
 
 
 HERE = pathlib.Path(__file__).parent
-OUT = HERE / "index.html"
+# Published at /mlk-weekend-2027.html (the URL that was shared), beside this folder.
+OUT = HERE.parent / "mlk-weekend-2027.html"
+IMG = HERE.name + "/img"
 EXTRAS = json.loads((HERE / "extras.json").read_text()) if (HERE / "extras.json").exists() else {}
 
 AMEN = ["Hot tub", "Sauna", "Indoor pool", "Game room", "Fireplace", "Theater", "Gym", "EV charger", "Kid gear"]
@@ -180,8 +182,8 @@ def img(key, cls="hero"):
     ims = sorted(p.name for p in (HERE / "img").glob(f"{key}-*.jpg"))
     if not ims:
         return f'<div class="{cls} ph">No photo available</div>'
-    main = f'<img class="{cls} main" loading="lazy" src="img/{ims[0]}" alt="">'
-    thumbs = "".join(f'<img loading="lazy" src="img/{u}" alt="" onclick="swap(this)">' for u in ims[1:5])
+    main = f'<img class="{cls} main" loading="lazy" src="{IMG}/{ims[0]}" alt="">'
+    thumbs = "".join(f'<img loading="lazy" src="{IMG}/{u}" alt="" onclick="swap(this)">' for u in ims[1:5])
     return main + (f'<div class="thumbs">{thumbs}</div>' if thumbs else "")
 
 def chip(label, val):
